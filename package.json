@@ -1,0 +1,19 @@
+{
+    "name": "bn-badge-log-parser",
+    "module": "index.ts",
+    "type": "module",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start": "bun run index.ts"
+    },
+    "devDependencies": {
+        "@types/bun": "latest"
+    },
+    "peerDependencies": {
+        "typescript": "^5"
+    },
+    "dependencies": {
+        "osu-api-v2-js": "^3.0.0"
+    }
+}
